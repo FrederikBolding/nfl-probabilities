@@ -1273,8 +1273,8 @@
         "week": 12,
         "teamA": "TB",
         "teamB": "CAR",
-        "teamAScore": null,
-        "teamBScore": null
+        "teamAScore": 20,
+        "teamBScore": 38
       }
     ],
     [
