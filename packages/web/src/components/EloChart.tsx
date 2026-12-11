@@ -26,7 +26,7 @@ export function EloChart({ team }: { team: string }) {
   });
 
   return (
-    <Chart.Root maxH="sm" chart={chart}>
+    <Chart.Root h="sm" maxH="sm" chart={chart}>
       <LineChart data={chart.data}>
         <CartesianGrid
           stroke={chart.color("border")}
