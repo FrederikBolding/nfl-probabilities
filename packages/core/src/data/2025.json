@@ -1,113 +1,97 @@
 {
-  "weeks": [
+  "regularSeason": [
     [
       {
-        "week": 1,
         "teamA": "PHI",
         "teamB": "DAL",
         "teamAScore": 24,
         "teamBScore": 20
       },
       {
-        "week": 1,
         "teamA": "LAC",
         "teamB": "KC",
         "teamAScore": 27,
         "teamBScore": 21
       },
       {
-        "week": 1,
         "teamA": "ATL",
         "teamB": "TB",
         "teamAScore": 20,
         "teamBScore": 23
       },
       {
-        "week": 1,
         "teamA": "CLE",
         "teamB": "CIN",
         "teamAScore": 16,
         "teamBScore": 17
       },
       {
-        "week": 1,
         "teamA": "IND",
         "teamB": "MIA",
         "teamAScore": 33,
         "teamBScore": 8
       },
       {
-        "week": 1,
         "teamA": "NE",
         "teamB": "LV",
         "teamAScore": 13,
         "teamBScore": 20
       },
       {
-        "week": 1,
         "teamA": "NO",
         "teamB": "ARI",
         "teamAScore": 13,
         "teamBScore": 20
       },
       {
-        "week": 1,
         "teamA": "NYJ",
         "teamB": "PIT",
         "teamAScore": 32,
         "teamBScore": 34
       },
       {
-        "week": 1,
         "teamA": "WSH",
         "teamB": "NYG",
         "teamAScore": 21,
         "teamBScore": 6
       },
       {
-        "week": 1,
         "teamA": "JAX",
         "teamB": "CAR",
         "teamAScore": 26,
         "teamBScore": 10
       },
       {
-        "week": 1,
         "teamA": "DEN",
         "teamB": "TEN",
         "teamAScore": 20,
         "teamBScore": 12
       },
       {
-        "week": 1,
         "teamA": "SEA",
         "teamB": "SF",
         "teamAScore": 13,
         "teamBScore": 17
       },
       {
-        "week": 1,
         "teamA": "GB",
         "teamB": "DET",
         "teamAScore": 27,
         "teamBScore": 13
       },
       {
-        "week": 1,
         "teamA": "LAR",
         "teamB": "HOU",
         "teamAScore": 14,
         "teamBScore": 9
       },
       {
-        "week": 1,
         "teamA": "BUF",
         "teamB": "BAL",
         "teamAScore": 41,
         "teamBScore": 40
       },
       {
-        "week": 1,
         "teamA": "CHI",
         "teamB": "MIN",
         "teamAScore": 24,
@@ -116,112 +100,96 @@
     ],
     [
       {
-        "week": 2,
         "teamA": "GB",
         "teamB": "WSH",
         "teamAScore": 27,
         "teamBScore": 18
       },
       {
-        "week": 2,
         "teamA": "CIN",
         "teamB": "JAX",
         "teamAScore": 31,
         "teamBScore": 27
       },
       {
-        "week": 2,
         "teamA": "DAL",
         "teamB": "NYG",
         "teamAScore": 40,
         "teamBScore": 37
       },
       {
-        "week": 2,
         "teamA": "TEN",
         "teamB": "LAR",
         "teamAScore": 19,
         "teamBScore": 33
       },
       {
-        "week": 2,
         "teamA": "MIA",
         "teamB": "NE",
         "teamAScore": 27,
         "teamBScore": 33
       },
       {
-        "week": 2,
         "teamA": "NYJ",
         "teamB": "BUF",
         "teamAScore": 10,
         "teamBScore": 30
       },
       {
-        "week": 2,
         "teamA": "PIT",
         "teamB": "SEA",
         "teamAScore": 17,
         "teamBScore": 31
       },
       {
-        "week": 2,
         "teamA": "BAL",
         "teamB": "CLE",
         "teamAScore": 41,
         "teamBScore": 17
       },
       {
-        "week": 2,
         "teamA": "IND",
         "teamB": "DEN",
         "teamAScore": 29,
         "teamBScore": 28
       },
       {
-        "week": 2,
         "teamA": "ARI",
         "teamB": "CAR",
         "teamAScore": 27,
         "teamBScore": 22
       },
       {
-        "week": 2,
         "teamA": "KC",
         "teamB": "PHI",
         "teamAScore": 17,
         "teamBScore": 20
       },
       {
-        "week": 2,
         "teamA": "DET",
         "teamB": "CHI",
         "teamAScore": 52,
         "teamBScore": 21
       },
       {
-        "week": 2,
         "teamA": "NO",
         "teamB": "SF",
         "teamAScore": 21,
         "teamBScore": 26
       },
       {
-        "week": 2,
         "teamA": "MIN",
         "teamB": "ATL",
         "teamAScore": 6,
         "teamBScore": 22
       },
       {
-        "week": 2,
         "teamA": "HOU",
         "teamB": "TB",
         "teamAScore": 19,
         "teamBScore": 20
       },
       {
-        "week": 2,
         "teamA": "LV",
         "teamB": "LAC",
         "teamAScore": 9,
@@ -230,112 +198,96 @@
     ],
     [
       {
-        "week": 3,
         "teamA": "BUF",
         "teamB": "MIA",
         "teamAScore": 31,
         "teamBScore": 21
       },
       {
-        "week": 3,
         "teamA": "CLE",
         "teamB": "GB",
         "teamAScore": 13,
         "teamBScore": 10
       },
       {
-        "week": 3,
         "teamA": "TEN",
         "teamB": "IND",
         "teamAScore": 20,
         "teamBScore": 41
       },
       {
-        "week": 3,
         "teamA": "MIN",
         "teamB": "CIN",
         "teamAScore": 48,
         "teamBScore": 10
       },
       {
-        "week": 3,
         "teamA": "NE",
         "teamB": "PIT",
         "teamAScore": 14,
         "teamBScore": 21
       },
       {
-        "week": 3,
         "teamA": "PHI",
         "teamB": "LAR",
         "teamAScore": 33,
         "teamBScore": 26
       },
       {
-        "week": 3,
         "teamA": "TB",
         "teamB": "NYJ",
         "teamAScore": 29,
         "teamBScore": 27
       },
       {
-        "week": 3,
         "teamA": "WSH",
         "teamB": "LV",
         "teamAScore": 41,
         "teamBScore": 24
       },
       {
-        "week": 3,
         "teamA": "CAR",
         "teamB": "ATL",
         "teamAScore": 30,
         "teamBScore": 0
       },
       {
-        "week": 3,
         "teamA": "JAX",
         "teamB": "HOU",
         "teamAScore": 17,
         "teamBScore": 10
       },
       {
-        "week": 3,
         "teamA": "LAC",
         "teamB": "DEN",
         "teamAScore": 23,
         "teamBScore": 20
       },
       {
-        "week": 3,
         "teamA": "SEA",
         "teamB": "NO",
         "teamAScore": 44,
         "teamBScore": 13
       },
       {
-        "week": 3,
         "teamA": "CHI",
         "teamB": "DAL",
         "teamAScore": 31,
         "teamBScore": 14
       },
       {
-        "week": 3,
         "teamA": "SF",
         "teamB": "ARI",
         "teamAScore": 16,
         "teamBScore": 15
       },
       {
-        "week": 3,
         "teamA": "NYG",
         "teamB": "KC",
         "teamAScore": 9,
         "teamBScore": 22
       },
       {
-        "week": 3,
         "teamA": "BAL",
         "teamB": "DET",
         "teamAScore": 30,
@@ -344,112 +296,96 @@
     ],
     [
       {
-        "week": 4,
         "teamA": "ARI",
         "teamB": "SEA",
         "teamAScore": 20,
         "teamBScore": 23
       },
       {
-        "week": 4,
         "teamA": "PIT",
         "teamB": "MIN",
         "teamAScore": 24,
         "teamBScore": 21
       },
       {
-        "week": 4,
         "teamA": "ATL",
         "teamB": "WSH",
         "teamAScore": 34,
         "teamBScore": 27
       },
       {
-        "week": 4,
         "teamA": "BUF",
         "teamB": "NO",
         "teamAScore": 31,
         "teamBScore": 19
       },
       {
-        "week": 4,
         "teamA": "DET",
         "teamB": "CLE",
         "teamAScore": 34,
         "teamBScore": 10
       },
       {
-        "week": 4,
         "teamA": "NE",
         "teamB": "CAR",
         "teamAScore": 42,
         "teamBScore": 13
       },
       {
-        "week": 4,
         "teamA": "NYG",
         "teamB": "LAC",
         "teamAScore": 21,
         "teamBScore": 18
       },
       {
-        "week": 4,
         "teamA": "TB",
         "teamB": "PHI",
         "teamAScore": 25,
         "teamBScore": 31
       },
       {
-        "week": 4,
         "teamA": "HOU",
         "teamB": "TEN",
         "teamAScore": 26,
         "teamBScore": 0
       },
       {
-        "week": 4,
         "teamA": "LAR",
         "teamB": "IND",
         "teamAScore": 27,
         "teamBScore": 20
       },
       {
-        "week": 4,
         "teamA": "SF",
         "teamB": "JAX",
         "teamAScore": 21,
         "teamBScore": 26
       },
       {
-        "week": 4,
         "teamA": "KC",
         "teamB": "BAL",
         "teamAScore": 37,
         "teamBScore": 20
       },
       {
-        "week": 4,
         "teamA": "LV",
         "teamB": "CHI",
         "teamAScore": 24,
         "teamBScore": 25
       },
       {
-        "week": 4,
         "teamA": "DAL",
         "teamB": "GB",
         "teamAScore": 40,
         "teamBScore": 40
       },
       {
-        "week": 4,
         "teamA": "MIA",
         "teamB": "NYJ",
         "teamAScore": 27,
         "teamBScore": 21
       },
       {
-        "week": 4,
         "teamA": "DEN",
         "teamB": "CIN",
         "teamAScore": 28,
@@ -458,98 +394,84 @@
     ],
     [
       {
-        "week": 5,
         "teamA": "LAR",
         "teamB": "SF",
         "teamAScore": 23,
         "teamBScore": 26
       },
       {
-        "week": 5,
         "teamA": "CLE",
         "teamB": "MIN",
         "teamAScore": 17,
         "teamBScore": 21
       },
       {
-        "week": 5,
         "teamA": "IND",
         "teamB": "LV",
         "teamAScore": 40,
         "teamBScore": 6
       },
       {
-        "week": 5,
         "teamA": "NO",
         "teamB": "NYG",
         "teamAScore": 26,
         "teamBScore": 14
       },
       {
-        "week": 5,
         "teamA": "NYJ",
         "teamB": "DAL",
         "teamAScore": 22,
         "teamBScore": 37
       },
       {
-        "week": 5,
         "teamA": "PHI",
         "teamB": "DEN",
         "teamAScore": 17,
         "teamBScore": 21
       },
       {
-        "week": 5,
         "teamA": "CAR",
         "teamB": "MIA",
         "teamAScore": 27,
         "teamBScore": 24
       },
       {
-        "week": 5,
         "teamA": "BAL",
         "teamB": "HOU",
         "teamAScore": 10,
         "teamBScore": 44
       },
       {
-        "week": 5,
         "teamA": "ARI",
         "teamB": "TEN",
         "teamAScore": 21,
         "teamBScore": 22
       },
       {
-        "week": 5,
         "teamA": "SEA",
         "teamB": "TB",
         "teamAScore": 35,
         "teamBScore": 38
       },
       {
-        "week": 5,
         "teamA": "CIN",
         "teamB": "DET",
         "teamAScore": 24,
         "teamBScore": 37
       },
       {
-        "week": 5,
         "teamA": "LAC",
         "teamB": "WSH",
         "teamAScore": 10,
         "teamBScore": 27
       },
       {
-        "week": 5,
         "teamA": "BUF",
         "teamB": "NE",
         "teamAScore": 20,
         "teamBScore": 23
       },
       {
-        "week": 5,
         "teamA": "JAX",
         "teamB": "KC",
         "teamAScore": 31,
@@ -558,105 +480,90 @@
     ],
     [
       {
-        "week": 6,
         "teamA": "NYG",
         "teamB": "PHI",
         "teamAScore": 34,
         "teamBScore": 17
       },
       {
-        "week": 6,
         "teamA": "NYJ",
         "teamB": "DEN",
         "teamAScore": 11,
         "teamBScore": 13
       },
       {
-        "week": 6,
         "teamA": "IND",
         "teamB": "ARI",
         "teamAScore": 31,
         "teamBScore": 27
       },
       {
-        "week": 6,
         "teamA": "MIA",
         "teamB": "LAC",
         "teamAScore": 27,
         "teamBScore": 29
       },
       {
-        "week": 6,
         "teamA": "PIT",
         "teamB": "CLE",
         "teamAScore": 23,
         "teamBScore": 9
       },
       {
-        "week": 6,
         "teamA": "TB",
         "teamB": "SF",
         "teamAScore": 30,
         "teamBScore": 19
       },
       {
-        "week": 6,
         "teamA": "CAR",
         "teamB": "DAL",
         "teamAScore": 30,
         "teamBScore": 27
       },
       {
-        "week": 6,
         "teamA": "JAX",
         "teamB": "SEA",
         "teamAScore": 12,
         "teamBScore": 20
       },
       {
-        "week": 6,
         "teamA": "BAL",
         "teamB": "LAR",
         "teamAScore": 3,
         "teamBScore": 17
       },
       {
-        "week": 6,
         "teamA": "LV",
         "teamB": "TEN",
         "teamAScore": 20,
         "teamBScore": 10
       },
       {
-        "week": 6,
         "teamA": "GB",
         "teamB": "CIN",
         "teamAScore": 27,
         "teamBScore": 18
       },
       {
-        "week": 6,
         "teamA": "NO",
         "teamB": "NE",
         "teamAScore": 19,
         "teamBScore": 25
       },
       {
-        "week": 6,
         "teamA": "KC",
         "teamB": "DET",
         "teamAScore": 30,
         "teamBScore": 17
       },
       {
-        "week": 6,
         "teamA": "ATL",
         "teamB": "BUF",
         "teamAScore": 24,
         "teamBScore": 14
       },
       {
-        "week": 6,
         "teamA": "WSH",
         "teamB": "CHI",
         "teamAScore": 24,
@@ -665,105 +572,90 @@
     ],
     [
       {
-        "week": 7,
         "teamA": "CIN",
         "teamB": "PIT",
         "teamAScore": 33,
         "teamBScore": 31
       },
       {
-        "week": 7,
         "teamA": "JAX",
         "teamB": "LAR",
         "teamAScore": 7,
         "teamBScore": 35
       },
       {
-        "week": 7,
         "teamA": "CHI",
         "teamB": "NO",
         "teamAScore": 26,
         "teamBScore": 14
       },
       {
-        "week": 7,
         "teamA": "CLE",
         "teamB": "MIA",
         "teamAScore": 31,
         "teamBScore": 6
       },
       {
-        "week": 7,
         "teamA": "TEN",
         "teamB": "NE",
         "teamAScore": 13,
         "teamBScore": 31
       },
       {
-        "week": 7,
         "teamA": "KC",
         "teamB": "LV",
         "teamAScore": 31,
         "teamBScore": 0
       },
       {
-        "week": 7,
         "teamA": "MIN",
         "teamB": "PHI",
         "teamAScore": 22,
         "teamBScore": 28
       },
       {
-        "week": 7,
         "teamA": "NYJ",
         "teamB": "CAR",
         "teamAScore": 6,
         "teamBScore": 13
       },
       {
-        "week": 7,
         "teamA": "DEN",
         "teamB": "NYG",
         "teamAScore": 33,
         "teamBScore": 32
       },
       {
-        "week": 7,
         "teamA": "LAC",
         "teamB": "IND",
         "teamAScore": 24,
         "teamBScore": 38
       },
       {
-        "week": 7,
         "teamA": "DAL",
         "teamB": "WSH",
         "teamAScore": 44,
         "teamBScore": 22
       },
       {
-        "week": 7,
         "teamA": "ARI",
         "teamB": "GB",
         "teamAScore": 23,
         "teamBScore": 27
       },
       {
-        "week": 7,
         "teamA": "SF",
         "teamB": "ATL",
         "teamAScore": 20,
         "teamBScore": 10
       },
       {
-        "week": 7,
         "teamA": "DET",
         "teamB": "TB",
         "teamAScore": 24,
         "teamBScore": 9
       },
       {
-        "week": 7,
         "teamA": "SEA",
         "teamB": "HOU",
         "teamAScore": 27,
@@ -772,91 +664,78 @@
     ],
     [
       {
-        "week": 8,
         "teamA": "LAC",
         "teamB": "MIN",
         "teamAScore": 37,
         "teamBScore": 10
       },
       {
-        "week": 8,
         "teamA": "ATL",
         "teamB": "MIA",
         "teamAScore": 10,
         "teamBScore": 34
       },
       {
-        "week": 8,
         "teamA": "CIN",
         "teamB": "NYJ",
         "teamAScore": 38,
         "teamBScore": 39
       },
       {
-        "week": 8,
         "teamA": "NE",
         "teamB": "CLE",
         "teamAScore": 32,
         "teamBScore": 13
       },
       {
-        "week": 8,
         "teamA": "PHI",
         "teamB": "NYG",
         "teamAScore": 38,
         "teamBScore": 20
       },
       {
-        "week": 8,
         "teamA": "CAR",
         "teamB": "BUF",
         "teamAScore": 9,
         "teamBScore": 40
       },
       {
-        "week": 8,
         "teamA": "BAL",
         "teamB": "CHI",
         "teamAScore": 30,
         "teamBScore": 16
       },
       {
-        "week": 8,
         "teamA": "HOU",
         "teamB": "SF",
         "teamAScore": 26,
         "teamBScore": 15
       },
       {
-        "week": 8,
         "teamA": "NO",
         "teamB": "TB",
         "teamAScore": 3,
         "teamBScore": 23
       },
       {
-        "week": 8,
         "teamA": "DEN",
         "teamB": "DAL",
         "teamAScore": 44,
         "teamBScore": 24
       },
       {
-        "week": 8,
         "teamA": "IND",
         "teamB": "TEN",
         "teamAScore": 38,
         "teamBScore": 14
       },
       {
-        "week": 8,
         "teamA": "PIT",
         "teamB": "GB",
         "teamAScore": 25,
         "teamBScore": 35
       },
       {
-        "week": 8,
         "teamA": "KC",
         "teamB": "WSH",
         "teamAScore": 28,
@@ -865,98 +744,84 @@
     ],
     [
       {
-        "week": 9,
         "teamA": "MIA",
         "teamB": "BAL",
         "teamAScore": 6,
         "teamBScore": 28
       },
       {
-        "week": 9,
         "teamA": "CIN",
         "teamB": "CHI",
         "teamAScore": 42,
         "teamBScore": 47
       },
       {
-        "week": 9,
         "teamA": "DET",
         "teamB": "MIN",
         "teamAScore": 24,
         "teamBScore": 27
       },
       {
-        "week": 9,
         "teamA": "GB",
         "teamB": "CAR",
         "teamAScore": 13,
         "teamBScore": 16
       },
       {
-        "week": 9,
         "teamA": "TEN",
         "teamB": "LAC",
         "teamAScore": 20,
         "teamBScore": 27
       },
       {
-        "week": 9,
         "teamA": "NE",
         "teamB": "ATL",
         "teamAScore": 24,
         "teamBScore": 23
       },
       {
-        "week": 9,
         "teamA": "NYG",
         "teamB": "SF",
         "teamAScore": 24,
         "teamBScore": 34
       },
       {
-        "week": 9,
         "teamA": "PIT",
         "teamB": "IND",
         "teamAScore": 27,
         "teamBScore": 20
       },
       {
-        "week": 9,
         "teamA": "HOU",
         "teamB": "DEN",
         "teamAScore": 15,
         "teamBScore": 18
       },
       {
-        "week": 9,
         "teamA": "LV",
         "teamB": "JAX",
         "teamAScore": 29,
         "teamBScore": 30
       },
       {
-        "week": 9,
         "teamA": "LAR",
         "teamB": "NO",
         "teamAScore": 34,
         "teamBScore": 10
       },
       {
-        "week": 9,
         "teamA": "BUF",
         "teamB": "KC",
         "teamAScore": 28,
         "teamBScore": 21
       },
       {
-        "week": 9,
         "teamA": "WSH",
         "teamB": "SEA",
         "teamAScore": 14,
         "teamBScore": 38
       },
       {
-        "week": 9,
         "teamA": "DAL",
         "teamB": "ARI",
         "teamAScore": 17,
@@ -965,98 +830,84 @@
     ],
     [
       {
-        "week": 10,
         "teamA": "DEN",
         "teamB": "LV",
         "teamAScore": 10,
         "teamBScore": 7
       },
       {
-        "week": 10,
         "teamA": "IND",
         "teamB": "ATL",
         "teamAScore": 31,
         "teamBScore": 25
       },
       {
-        "week": 10,
         "teamA": "CHI",
         "teamB": "NYG",
         "teamAScore": 24,
         "teamBScore": 20
       },
       {
-        "week": 10,
         "teamA": "MIA",
         "teamB": "BUF",
         "teamAScore": 30,
         "teamBScore": 13
       },
       {
-        "week": 10,
         "teamA": "MIN",
         "teamB": "BAL",
         "teamAScore": 19,
         "teamBScore": 27
       },
       {
-        "week": 10,
         "teamA": "NYJ",
         "teamB": "CLE",
         "teamAScore": 27,
         "teamBScore": 20
       },
       {
-        "week": 10,
         "teamA": "TB",
         "teamB": "NE",
         "teamAScore": 23,
         "teamBScore": 28
       },
       {
-        "week": 10,
         "teamA": "CAR",
         "teamB": "NO",
         "teamAScore": 7,
         "teamBScore": 17
       },
       {
-        "week": 10,
         "teamA": "HOU",
         "teamB": "JAX",
         "teamAScore": 36,
         "teamBScore": 29
       },
       {
-        "week": 10,
         "teamA": "SEA",
         "teamB": "ARI",
         "teamAScore": 44,
         "teamBScore": 22
       },
       {
-        "week": 10,
         "teamA": "SF",
         "teamB": "LAR",
         "teamAScore": 26,
         "teamBScore": 42
       },
       {
-        "week": 10,
         "teamA": "WSH",
         "teamB": "DET",
         "teamAScore": 22,
         "teamBScore": 44
       },
       {
-        "week": 10,
         "teamA": "LAC",
         "teamB": "PIT",
         "teamAScore": 25,
         "teamBScore": 10
       },
       {
-        "week": 10,
         "teamA": "GB",
         "teamB": "PHI",
         "teamAScore": 7,
@@ -1065,105 +916,90 @@
     ],
     [
       {
-        "week": 11,
         "teamA": "NE",
         "teamB": "NYJ",
         "teamAScore": 27,
         "teamBScore": 14
       },
       {
-        "week": 11,
         "teamA": "MIA",
         "teamB": "WSH",
         "teamAScore": 16,
         "teamBScore": 13
       },
       {
-        "week": 11,
         "teamA": "ATL",
         "teamB": "CAR",
         "teamAScore": 27,
         "teamBScore": 30
       },
       {
-        "week": 11,
         "teamA": "BUF",
         "teamB": "TB",
         "teamAScore": 44,
         "teamBScore": 32
       },
       {
-        "week": 11,
         "teamA": "TEN",
         "teamB": "HOU",
         "teamAScore": 13,
         "teamBScore": 16
       },
       {
-        "week": 11,
         "teamA": "MIN",
         "teamB": "CHI",
         "teamAScore": 17,
         "teamBScore": 19
       },
       {
-        "week": 11,
         "teamA": "NYG",
         "teamB": "GB",
         "teamAScore": 20,
         "teamBScore": 27
       },
       {
-        "week": 11,
         "teamA": "PIT",
         "teamB": "CIN",
         "teamAScore": 34,
         "teamBScore": 12
       },
       {
-        "week": 11,
         "teamA": "JAX",
         "teamB": "LAC",
         "teamAScore": 35,
         "teamBScore": 6
       },
       {
-        "week": 11,
         "teamA": "LAR",
         "teamB": "SEA",
         "teamAScore": 21,
         "teamBScore": 19
       },
       {
-        "week": 11,
         "teamA": "ARI",
         "teamB": "SF",
         "teamAScore": 22,
         "teamBScore": 41
       },
       {
-        "week": 11,
         "teamA": "CLE",
         "teamB": "BAL",
         "teamAScore": 16,
         "teamBScore": 23
       },
       {
-        "week": 11,
         "teamA": "DEN",
         "teamB": "KC",
         "teamAScore": 22,
         "teamBScore": 19
       },
       {
-        "week": 11,
         "teamA": "PHI",
         "teamB": "DET",
         "teamAScore": 16,
         "teamBScore": 9
       },
       {
-        "week": 11,
         "teamA": "LV",
         "teamB": "DAL",
         "teamAScore": 16,
@@ -1172,98 +1008,84 @@
     ],
     [
       {
-        "week": 12,
         "teamA": "HOU",
         "teamB": "BUF",
         "teamAScore": 23,
         "teamBScore": 19
       },
       {
-        "week": 12,
         "teamA": "CHI",
         "teamB": "PIT",
         "teamAScore": 31,
         "teamBScore": 28
       },
       {
-        "week": 12,
         "teamA": "CIN",
         "teamB": "NE",
         "teamAScore": 20,
         "teamBScore": 26
       },
       {
-        "week": 12,
         "teamA": "DET",
         "teamB": "NYG",
         "teamAScore": 34,
         "teamBScore": 27
       },
       {
-        "week": 12,
         "teamA": "GB",
         "teamB": "MIN",
         "teamAScore": 23,
         "teamBScore": 6
       },
       {
-        "week": 12,
         "teamA": "TEN",
         "teamB": "SEA",
         "teamAScore": 24,
         "teamBScore": 30
       },
       {
-        "week": 12,
         "teamA": "KC",
         "teamB": "IND",
         "teamAScore": 23,
         "teamBScore": 20
       },
       {
-        "week": 12,
         "teamA": "BAL",
         "teamB": "NYJ",
         "teamAScore": 23,
         "teamBScore": 10
       },
       {
-        "week": 12,
         "teamA": "LV",
         "teamB": "CLE",
         "teamAScore": 10,
         "teamBScore": 24
       },
       {
-        "week": 12,
         "teamA": "ARI",
         "teamB": "JAX",
         "teamAScore": 24,
         "teamBScore": 27
       },
       {
-        "week": 12,
         "teamA": "DAL",
         "teamB": "PHI",
         "teamAScore": 24,
         "teamBScore": 21
       },
       {
-        "week": 12,
         "teamA": "NO",
         "teamB": "ATL",
         "teamAScore": 10,
         "teamBScore": 24
       },
       {
-        "week": 12,
         "teamA": "LAR",
         "teamB": "TB",
         "teamAScore": 34,
         "teamBScore": 7
       },
       {
-        "week": 12,
         "teamA": "SF",
         "teamB": "CAR",
         "teamAScore": 20,
@@ -1272,112 +1094,96 @@
     ],
     [
       {
-        "week": 13,
         "teamA": "DET",
         "teamB": "GB",
         "teamAScore": 24,
         "teamBScore": 31
       },
       {
-        "week": 13,
         "teamA": "DAL",
         "teamB": "KC",
         "teamAScore": 31,
         "teamBScore": 28
       },
       {
-        "week": 13,
         "teamA": "BAL",
         "teamB": "CIN",
         "teamAScore": 14,
         "teamBScore": 32
       },
       {
-        "week": 13,
         "teamA": "PHI",
         "teamB": "CHI",
         "teamAScore": 15,
         "teamBScore": 24
       },
       {
-        "week": 13,
         "teamA": "CLE",
         "teamB": "SF",
         "teamAScore": 8,
         "teamBScore": 26
       },
       {
-        "week": 13,
         "teamA": "TEN",
         "teamB": "JAX",
         "teamAScore": 3,
         "teamBScore": 25
       },
       {
-        "week": 13,
         "teamA": "IND",
         "teamB": "HOU",
         "teamAScore": 16,
         "teamBScore": 20
       },
       {
-        "week": 13,
         "teamA": "MIA",
         "teamB": "NO",
         "teamAScore": 21,
         "teamBScore": 17
       },
       {
-        "week": 13,
         "teamA": "NYJ",
         "teamB": "ATL",
         "teamAScore": 27,
         "teamBScore": 24
       },
       {
-        "week": 13,
         "teamA": "TB",
         "teamB": "ARI",
         "teamAScore": 20,
         "teamBScore": 17
       },
       {
-        "week": 13,
         "teamA": "CAR",
         "teamB": "LAR",
         "teamAScore": 31,
         "teamBScore": 28
       },
       {
-        "week": 13,
         "teamA": "SEA",
         "teamB": "MIN",
         "teamAScore": 26,
         "teamBScore": 0
       },
       {
-        "week": 13,
         "teamA": "PIT",
         "teamB": "BUF",
         "teamAScore": 7,
         "teamBScore": 26
       },
       {
-        "week": 13,
         "teamA": "LAC",
         "teamB": "LV",
         "teamAScore": 31,
         "teamBScore": 14
       },
       {
-        "week": 13,
         "teamA": "WSH",
         "teamB": "DEN",
         "teamAScore": 26,
         "teamBScore": 27
       },
       {
-        "week": 13,
         "teamA": "NE",
         "teamB": "NYG",
         "teamAScore": 33,
@@ -1386,98 +1192,84 @@
     ],
     [
       {
-        "week": 14,
         "teamA": "DET",
         "teamB": "DAL",
         "teamAScore": 44,
         "teamBScore": 30
       },
       {
-        "week": 14,
         "teamA": "ATL",
         "teamB": "SEA",
         "teamAScore": 9,
         "teamBScore": 37
       },
       {
-        "week": 14,
         "teamA": "CLE",
         "teamB": "TEN",
         "teamAScore": 29,
         "teamBScore": 31
       },
       {
-        "week": 14,
         "teamA": "GB",
         "teamB": "CHI",
         "teamAScore": 28,
         "teamBScore": 21
       },
       {
-        "week": 14,
         "teamA": "MIN",
         "teamB": "WSH",
         "teamAScore": 31,
         "teamBScore": 0
       },
       {
-        "week": 14,
         "teamA": "NYJ",
         "teamB": "MIA",
         "teamAScore": 10,
         "teamBScore": 34
       },
       {
-        "week": 14,
         "teamA": "TB",
         "teamB": "NO",
         "teamAScore": 20,
         "teamBScore": 24
       },
       {
-        "week": 14,
         "teamA": "JAX",
         "teamB": "IND",
         "teamAScore": 36,
         "teamBScore": 19
       },
       {
-        "week": 14,
         "teamA": "BAL",
         "teamB": "PIT",
         "teamAScore": 22,
         "teamBScore": 27
       },
       {
-        "week": 14,
         "teamA": "LV",
         "teamB": "DEN",
         "teamAScore": 17,
         "teamBScore": 24
       },
       {
-        "week": 14,
         "teamA": "BUF",
         "teamB": "CIN",
         "teamAScore": 39,
         "teamBScore": 34
       },
       {
-        "week": 14,
         "teamA": "ARI",
         "teamB": "LAR",
         "teamAScore": 17,
         "teamBScore": 45
       },
       {
-        "week": 14,
         "teamA": "KC",
         "teamB": "HOU",
         "teamAScore": 10,
         "teamBScore": 20
       },
       {
-        "week": 14,
         "teamA": "LAC",
         "teamB": "PHI",
         "teamAScore": 22,
@@ -1486,112 +1278,96 @@
     ],
     [
       {
-        "week": 15,
         "teamA": "TB",
         "teamB": "ATL",
         "teamAScore": 28,
         "teamBScore": 29
       },
       {
-        "week": 15,
         "teamA": "CHI",
         "teamB": "CLE",
         "teamAScore": 31,
         "teamBScore": 3
       },
       {
-        "week": 15,
         "teamA": "CIN",
         "teamB": "BAL",
         "teamAScore": 0,
         "teamBScore": 24
       },
       {
-        "week": 15,
         "teamA": "KC",
         "teamB": "LAC",
         "teamAScore": 13,
         "teamBScore": 16
       },
       {
-        "week": 15,
         "teamA": "NE",
         "teamB": "BUF",
         "teamAScore": 31,
         "teamBScore": 35
       },
       {
-        "week": 15,
         "teamA": "NYG",
         "teamB": "WSH",
         "teamAScore": 21,
         "teamBScore": 29
       },
       {
-        "week": 15,
         "teamA": "PHI",
         "teamB": "LV",
         "teamAScore": 31,
         "teamBScore": 0
       },
       {
-        "week": 15,
         "teamA": "JAX",
         "teamB": "NYJ",
         "teamAScore": 48,
         "teamBScore": 20
       },
       {
-        "week": 15,
         "teamA": "HOU",
         "teamB": "ARI",
         "teamAScore": 40,
         "teamBScore": 20
       },
       {
-        "week": 15,
         "teamA": "DEN",
         "teamB": "GB",
         "teamAScore": 34,
         "teamBScore": 26
       },
       {
-        "week": 15,
         "teamA": "LAR",
         "teamB": "DET",
         "teamAScore": 41,
         "teamBScore": 34
       },
       {
-        "week": 15,
         "teamA": "NO",
         "teamB": "CAR",
         "teamAScore": 20,
         "teamBScore": 17
       },
       {
-        "week": 15,
         "teamA": "SF",
         "teamB": "TEN",
         "teamAScore": 37,
         "teamBScore": 24
       },
       {
-        "week": 15,
         "teamA": "SEA",
         "teamB": "IND",
         "teamAScore": 18,
         "teamBScore": 16
       },
       {
-        "week": 15,
         "teamA": "DAL",
         "teamB": "MIN",
         "teamAScore": 26,
         "teamBScore": 34
       },
       {
-        "week": 15,
         "teamA": "PIT",
         "teamB": "MIA",
         "teamAScore": 28,
@@ -1600,112 +1376,96 @@
     ],
     [
       {
-        "week": 16,
         "teamA": "SEA",
         "teamB": "LAR",
         "teamAScore": 38,
         "teamBScore": 37
       },
       {
-        "week": 16,
         "teamA": "WSH",
         "teamB": "PHI",
         "teamAScore": 18,
         "teamBScore": 29
       },
       {
-        "week": 16,
         "teamA": "CHI",
         "teamB": "GB",
         "teamAScore": 22,
         "teamBScore": 16
       },
       {
-        "week": 16,
         "teamA": "CLE",
         "teamB": "BUF",
         "teamAScore": 20,
         "teamBScore": 23
       },
       {
-        "week": 16,
         "teamA": "DAL",
         "teamB": "LAC",
         "teamAScore": 17,
         "teamBScore": 34
       },
       {
-        "week": 16,
         "teamA": "TEN",
         "teamB": "KC",
         "teamAScore": 26,
         "teamBScore": 9
       },
       {
-        "week": 16,
         "teamA": "NO",
         "teamB": "NYJ",
         "teamAScore": 29,
         "teamBScore": 6
       },
       {
-        "week": 16,
         "teamA": "NYG",
         "teamB": "MIN",
         "teamAScore": 13,
         "teamBScore": 16
       },
       {
-        "week": 16,
         "teamA": "CAR",
         "teamB": "TB",
         "teamAScore": 23,
         "teamBScore": 20
       },
       {
-        "week": 16,
         "teamA": "DEN",
         "teamB": "JAX",
         "teamAScore": 20,
         "teamBScore": 34
       },
       {
-        "week": 16,
         "teamA": "ARI",
         "teamB": "ATL",
         "teamAScore": 19,
         "teamBScore": 26
       },
       {
-        "week": 16,
         "teamA": "DET",
         "teamB": "PIT",
         "teamAScore": 24,
         "teamBScore": 29
       },
       {
-        "week": 16,
         "teamA": "HOU",
         "teamB": "LV",
         "teamAScore": 23,
         "teamBScore": 21
       },
       {
-        "week": 16,
         "teamA": "MIA",
         "teamB": "CIN",
         "teamAScore": 21,
         "teamBScore": 45
       },
       {
-        "week": 16,
         "teamA": "BAL",
         "teamB": "NE",
         "teamAScore": 24,
         "teamBScore": 28
       },
       {
-        "week": 16,
         "teamA": "IND",
         "teamB": "SF",
         "teamAScore": 27,
@@ -1714,112 +1474,96 @@
     ],
     [
       {
-        "week": 17,
         "teamA": "WSH",
         "teamB": "DAL",
         "teamAScore": 23,
         "teamBScore": 30
       },
       {
-        "week": 17,
         "teamA": "MIN",
         "teamB": "DET",
         "teamAScore": 23,
         "teamBScore": 10
       },
       {
-        "week": 17,
         "teamA": "KC",
         "teamB": "DEN",
         "teamAScore": 13,
         "teamBScore": 20
       },
       {
-        "week": 17,
         "teamA": "LAC",
         "teamB": "HOU",
         "teamAScore": 16,
         "teamBScore": 20
       },
       {
-        "week": 17,
         "teamA": "CIN",
         "teamB": "ARI",
         "teamAScore": 37,
         "teamBScore": 14
       },
       {
-        "week": 17,
         "teamA": "GB",
         "teamB": "BAL",
         "teamAScore": 24,
         "teamBScore": 41
       },
       {
-        "week": 17,
         "teamA": "LV",
         "teamB": "NYG",
         "teamAScore": 10,
         "teamBScore": 34
       },
       {
-        "week": 17,
         "teamA": "CAR",
         "teamB": "SEA",
         "teamAScore": 10,
         "teamBScore": 27
       },
       {
-        "week": 17,
         "teamA": "CLE",
         "teamB": "PIT",
         "teamAScore": 13,
         "teamBScore": 6
       },
       {
-        "week": 17,
         "teamA": "TEN",
         "teamB": "NO",
         "teamAScore": 26,
         "teamBScore": 34
       },
       {
-        "week": 17,
         "teamA": "IND",
         "teamB": "JAX",
         "teamAScore": 17,
         "teamBScore": 23
       },
       {
-        "week": 17,
         "teamA": "MIA",
         "teamB": "TB",
         "teamAScore": 20,
         "teamBScore": 17
       },
       {
-        "week": 17,
         "teamA": "NYJ",
         "teamB": "NE",
         "teamAScore": 10,
         "teamBScore": 42
       },
       {
-        "week": 17,
         "teamA": "BUF",
         "teamB": "PHI",
         "teamAScore": 12,
         "teamBScore": 13
       },
       {
-        "week": 17,
         "teamA": "SF",
         "teamB": "CHI",
         "teamAScore": 42,
         "teamBScore": 38
       },
       {
-        "week": 17,
         "teamA": "ATL",
         "teamB": "LAR",
         "teamAScore": 27,
@@ -1828,116 +1572,188 @@
     ],
     [
       {
-        "week": 18,
         "teamA": "TB",
         "teamB": "CAR",
         "teamAScore": 16,
         "teamBScore": 14
       },
       {
-        "week": 18,
         "teamA": "ATL",
         "teamB": "NO",
         "teamAScore": 19,
         "teamBScore": 17
       },
       {
-        "week": 18,
         "teamA": "BUF",
         "teamB": "NYJ",
         "teamAScore": 35,
         "teamBScore": 8
       },
       {
-        "week": 18,
         "teamA": "CHI",
         "teamB": "DET",
         "teamAScore": 16,
         "teamBScore": 19
       },
       {
-        "week": 18,
         "teamA": "CIN",
         "teamB": "CLE",
         "teamAScore": 18,
         "teamBScore": 20
       },
       {
-        "week": 18,
         "teamA": "DEN",
         "teamB": "LAC",
         "teamAScore": 19,
         "teamBScore": 3
       },
       {
-        "week": 18,
         "teamA": "LV",
         "teamB": "KC",
         "teamAScore": 14,
         "teamBScore": 12
       },
       {
-        "week": 18,
         "teamA": "LAR",
         "teamB": "ARI",
         "teamAScore": 37,
         "teamBScore": 20
       },
       {
-        "week": 18,
         "teamA": "MIN",
         "teamB": "GB",
         "teamAScore": 16,
         "teamBScore": 3
       },
       {
-        "week": 18,
         "teamA": "NE",
         "teamB": "MIA",
         "teamAScore": 38,
         "teamBScore": 10
       },
       {
-        "week": 18,
         "teamA": "NYG",
         "teamB": "DAL",
         "teamAScore": 34,
         "teamBScore": 17
       },
       {
-        "week": 18,
         "teamA": "PHI",
         "teamB": "WSH",
         "teamAScore": 17,
         "teamBScore": 24
       },
       {
-        "week": 18,
         "teamA": "SF",
         "teamB": "SEA",
         "teamAScore": 3,
         "teamBScore": 13
       },
       {
-        "week": 18,
         "teamA": "JAX",
         "teamB": "TEN",
         "teamAScore": 41,
         "teamBScore": 7
       },
       {
-        "week": 18,
         "teamA": "HOU",
         "teamB": "IND",
         "teamAScore": 38,
         "teamBScore": 30
       },
       {
-        "week": 18,
         "teamA": "PIT",
         "teamB": "BAL",
         "teamAScore": 26,
         "teamBScore": 24
+      }
+    ]
+  ],
+  "playoffs": [
+    [
+      {
+        "teamA": "CAR",
+        "teamB": "LAR",
+        "teamAScore": 31,
+        "teamBScore": 34
+      },
+      {
+        "teamA": "CHI",
+        "teamB": "GB",
+        "teamAScore": 31,
+        "teamBScore": 27
+      },
+      {
+        "teamA": "JAX",
+        "teamB": "BUF",
+        "teamAScore": 24,
+        "teamBScore": 27
+      },
+      {
+        "teamA": "PHI",
+        "teamB": "SF",
+        "teamAScore": 19,
+        "teamBScore": 23
+      },
+      {
+        "teamA": "NE",
+        "teamB": "LAC",
+        "teamAScore": 16,
+        "teamBScore": 3
+      },
+      {
+        "teamA": "PIT",
+        "teamB": "HOU",
+        "teamAScore": 6,
+        "teamBScore": 30
+      }
+    ],
+    [
+      {
+        "teamA": "DEN",
+        "teamB": "BUF",
+        "teamAScore": 33,
+        "teamBScore": 30
+      },
+      {
+        "teamA": "SEA",
+        "teamB": "SF",
+        "teamAScore": 41,
+        "teamBScore": 6
+      },
+      {
+        "teamA": "CHI",
+        "teamB": "LAR",
+        "teamAScore": 17,
+        "teamBScore": 20
+      },
+      {
+        "teamA": "NE",
+        "teamB": "HOU",
+        "teamAScore": 28,
+        "teamBScore": 16
+      }
+    ],
+    [
+      {
+        "teamA": "DEN",
+        "teamB": "NE",
+        "teamAScore": 7,
+        "teamBScore": 10
+      },
+      {
+        "teamA": "SEA",
+        "teamB": "LAR",
+        "teamAScore": 31,
+        "teamBScore": 27
+      }
+    ],
+    [
+      {
+        "teamA": "NE",
+        "teamB": "SEA",
+        "teamAScore": 13,
+        "teamBScore": 29
       }
     ]
   ]

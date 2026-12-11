@@ -45,11 +45,11 @@ export type Schedule = Record<string, (TeamScheduleWeek | null)[]>;
 export type ScheduleWithoutByes = Record<string, TeamScheduleWeek[]>;
 
 interface RawScheduleData {
-  weeks: RawScheduleGame[][];
+  regularSeason: RawScheduleGame[][];
+  playoffs: RawScheduleGame[][];
 }
 
 interface RawScheduleGame {
-  week: number;
   game: number;
   teamA: keyof typeof TEAMS_OBJECTS;
   teamB: keyof typeof TEAMS_OBJECTS;
@@ -83,33 +83,33 @@ export function formatSchedule(data: RawScheduleData): ScheduleWithoutByes {
     {}
   );
 
-  const allGames = data.weeks.flat();
+  data.regularSeason.forEach((week, index) => {
+    week.forEach((game) => {
+      const homeTeam = game.teamA;
+      const awayTeam = game.teamB;
 
-  allGames.forEach((game) => {
-    const homeTeam = game.teamA;
-    const awayTeam = game.teamB;
+      const [homeTeamResult, awayTeamResult] = getResult(
+        game.teamAScore,
+        game.teamBScore
+      );
 
-    const [homeTeamResult, awayTeamResult] = getResult(
-      game.teamAScore,
-      game.teamBScore
-    );
+      schedule[homeTeam]!.push({
+        week: index + 1,
+        opponent: awayTeam,
+        away: false,
+        result: homeTeamResult,
+        homeScore: game.teamAScore,
+        awayScore: game.teamBScore,
+      });
 
-    schedule[homeTeam]!.push({
-      week: game.week,
-      opponent: awayTeam,
-      away: false,
-      result: homeTeamResult,
-      homeScore: game.teamAScore,
-      awayScore: game.teamBScore,
-    });
-
-    schedule[awayTeam]!.push({
-      week: game.week,
-      opponent: homeTeam,
-      away: true,
-      result: awayTeamResult,
-      homeScore: game.teamAScore,
-      awayScore: game.teamBScore,
+      schedule[awayTeam]!.push({
+        week: index + 1,
+        opponent: homeTeam,
+        away: true,
+        result: awayTeamResult,
+        homeScore: game.teamAScore,
+        awayScore: game.teamBScore,
+      });
     });
   });
 

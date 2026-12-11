@@ -12,40 +12,58 @@ interface Event {
 const args = process.argv;
 const season = parseInt(args[2] ?? "2026");
 
+async function fetchRound(round: number, retry = false) {
+  const response = await fetch(
+    `https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4391&s=${season}&r=${round}`,
+  );
+
+  if (!response.ok) {
+    const retryHeader = response.headers.get('retry-after');
+    if (!retry && response.status === 429 && retryHeader) {
+      const retryTimeout = parseInt(retryHeader, 10) * 1000;
+      await new Promise(resolve => setTimeout(resolve, retryTimeout));
+      return fetchRound(round, true);
+    }
+
+    throw new Error(
+      `Failed to fetch "${round}" from API. Status code: ${response.status}`,
+    );
+  }
+
+  const json = (await response.json()) as { events: Event[] | null };
+
+  if (json.events === null) {
+    return [];
+  }
+
+  return json.events.map((event) => {
+    const teamA = TEAMS_OBJECTS[event.strHomeTeam].shorthand;
+    const teamB = TEAMS_OBJECTS[event.strAwayTeam].shorthand;
+
+    return {
+      teamA,
+      teamB,
+      teamAScore: event.intHomeScore ? parseInt(event.intHomeScore) : null,
+      teamBScore: event.intAwayScore ? parseInt(event.intAwayScore) : null,
+    };
+  });
+}
+
 async function main() {
-  const weeks = await Promise.all(
+  const regularSeason = await Promise.all(
     new Array(REGULAR_SEASON_GAMES + 1).fill(1).map(async (_, index) => {
       const week = index + 1;
-      const response = await fetch(
-        `https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4391&s=${season}&r=${week}`,
-      );
-
-      if (!response.ok) {
-        throw new Error(
-          `Failed to fetch from API. Status code: ${response.status}`,
-        );
-      }
-
-      const json = (await response.json()) as { events: Event[] };
-
-      return json.events.map((event) => {
-        const teamA = TEAMS_OBJECTS[event.strHomeTeam].shorthand;
-        const teamB = TEAMS_OBJECTS[event.strAwayTeam].shorthand;
-
-        return {
-          week,
-          teamA,
-          teamB,
-          teamAScore: event.intHomeScore ? parseInt(event.intHomeScore) : null,
-          teamBScore: event.intAwayScore ? parseInt(event.intAwayScore) : null,
-        };
-      });
+      return fetchRound(week);
     }),
+  );
+
+  const playoffs = await Promise.all(
+    [160, 125, 150, 200].map((round) => fetchRound(round)),
   );
 
   await writeFile(
     `../core/src/data/${season}.json`,
-    JSON.stringify({ weeks }, null, 2),
+    JSON.stringify({ regularSeason, playoffs }, null, 2),
   );
 }
 
