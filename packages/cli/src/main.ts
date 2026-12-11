@@ -33,7 +33,7 @@ async function main() {
     ).length;
     const isEliminated = seedingData.eliminatedTeams.includes(team.shorthand);
     const isClinched = seedingData.clinchedTeams.includes(team.shorthand);
-    const tag = isClinched ? "(P)" : isEliminated ? "(E)" : "";
+    const tag = isClinched ? "(C)" : isEliminated ? "(E)" : "";
     const playoffProbability = playoffProbabilities[team.shorthand]!;
     return [
       `${team.name.split(" ").at(-1)} ${tag}`,
