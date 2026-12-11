@@ -1382,8 +1382,8 @@
         "week": 14,
         "teamA": "NE",
         "teamB": "MIN",
-        "teamAScore": null,
-        "teamBScore": null
+        "teamAScore": 9,
+        "teamBScore": 10
       },
       {
         "week": 14,
