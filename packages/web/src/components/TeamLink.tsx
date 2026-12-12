@@ -37,8 +37,8 @@ export function TeamLink({
           </Text>
         </RouterLink>
       </ChakraLink>
-      {showPlayoffStatus && isClinched && <Badge colorScheme="green">C</Badge>}
-      {showPlayoffStatus && isEliminated && <Badge colorScheme="red">E</Badge>}
+      {showPlayoffStatus && isClinched && <Badge colorPalette="green">C</Badge>}
+      {showPlayoffStatus && isEliminated && <Badge colorPalette="red">E</Badge>}
     </Flex>
   );
 }
