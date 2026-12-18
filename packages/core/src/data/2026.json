@@ -1280,8 +1280,8 @@
       {
         "teamA": "LAC",
         "teamB": "SF",
-        "teamAScore": null,
-        "teamBScore": null
+        "teamAScore": 21,
+        "teamBScore": 31
       },
       {
         "teamA": "PHI",
@@ -1400,6 +1400,12 @@
         "teamBScore": null
       },
       {
+        "teamA": "IND",
+        "teamB": "CIN",
+        "teamAScore": null,
+        "teamBScore": null
+      },
+      {
         "teamA": "MIA",
         "teamB": "LAC",
         "teamAScore": null,
@@ -1438,12 +1444,6 @@
       {
         "teamA": "ATL",
         "teamB": "TB",
-        "teamAScore": null,
-        "teamBScore": null
-      },
-      {
-        "teamA": "IND",
-        "teamB": "CIN",
         "teamAScore": null,
         "teamBScore": null
       },
