@@ -1286,80 +1286,80 @@
       {
         "teamA": "PHI",
         "teamB": "SEA",
-        "teamAScore": null,
-        "teamBScore": null
+        "teamAScore": 17,
+        "teamBScore": 25
       },
       {
         "teamA": "BUF",
         "teamB": "CHI",
-        "teamAScore": null,
-        "teamBScore": null
+        "teamAScore": 34,
+        "teamBScore": 28
       },
       {
         "teamA": "GB",
         "teamB": "MIA",
-        "teamAScore": null,
-        "teamBScore": null
+        "teamAScore": 28,
+        "teamBScore": 7
       },
       {
         "teamA": "TEN",
         "teamB": "IND",
-        "teamAScore": null,
-        "teamBScore": null
+        "teamAScore": 20,
+        "teamBScore": 14
       },
       {
         "teamA": "NYG",
         "teamB": "CLE",
-        "teamAScore": null,
-        "teamBScore": null
+        "teamAScore": 21,
+        "teamBScore": 13
       },
       {
         "teamA": "PIT",
         "teamB": "BAL",
-        "teamAScore": null,
-        "teamBScore": null
+        "teamAScore": 13,
+        "teamBScore": 13
       },
       {
         "teamA": "TB",
         "teamB": "NO",
-        "teamAScore": null,
-        "teamBScore": null
+        "teamAScore": 20,
+        "teamBScore": 32
       },
       {
         "teamA": "WSH",
         "teamB": "ATL",
-        "teamAScore": null,
-        "teamBScore": null
+        "teamAScore": 21,
+        "teamBScore": 22
       },
       {
         "teamA": "CAR",
         "teamB": "CIN",
-        "teamAScore": null,
-        "teamBScore": null
+        "teamAScore": 45,
+        "teamBScore": 20
       },
       {
         "teamA": "HOU",
         "teamB": "JAX",
-        "teamAScore": null,
-        "teamBScore": null
+        "teamAScore": 10,
+        "teamBScore": 16
       },
       {
         "teamA": "ARI",
         "teamB": "NYJ",
-        "teamAScore": null,
-        "teamBScore": null
+        "teamAScore": 0,
+        "teamBScore": 17
       },
       {
         "teamA": "LV",
         "teamB": "DEN",
-        "teamAScore": null,
-        "teamBScore": null
+        "teamAScore": 13,
+        "teamBScore": 10
       },
       {
         "teamA": "LAR",
         "teamB": "DAL",
-        "teamAScore": null,
-        "teamBScore": null
+        "teamAScore": 7,
+        "teamBScore": 6
       },
       {
         "teamA": "MIN",
