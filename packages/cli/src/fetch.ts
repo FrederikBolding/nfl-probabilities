@@ -7,6 +7,7 @@ interface Event {
   strAwayTeam: keyof typeof TEAMS_OBJECTS;
   intHomeScore: string | null;
   intAwayScore: string | null;
+  strStatus: string;
 }
 
 const args = process.argv;
@@ -18,10 +19,10 @@ async function fetchRound(round: number, retry = false) {
   );
 
   if (!response.ok) {
-    const retryHeader = response.headers.get('retry-after');
+    const retryHeader = response.headers.get("retry-after");
     if (!retry && response.status === 429 && retryHeader) {
       const retryTimeout = parseInt(retryHeader, 10) * 1000;
-      await new Promise(resolve => setTimeout(resolve, retryTimeout));
+      await new Promise((resolve) => setTimeout(resolve, retryTimeout));
       return fetchRound(round, true);
     }
 
@@ -39,12 +40,15 @@ async function fetchRound(round: number, retry = false) {
   return json.events.map((event) => {
     const teamA = TEAMS_OBJECTS[event.strHomeTeam].shorthand;
     const teamB = TEAMS_OBJECTS[event.strAwayTeam].shorthand;
+    const finished = event.strStatus === "FT" || event.strStatus === "AOT";
 
     return {
       teamA,
       teamB,
-      teamAScore: event.intHomeScore ? parseInt(event.intHomeScore) : null,
-      teamBScore: event.intAwayScore ? parseInt(event.intAwayScore) : null,
+      teamAScore:
+        finished && event.intHomeScore ? parseInt(event.intHomeScore) : null,
+      teamBScore:
+        finished && event.intAwayScore ? parseInt(event.intAwayScore) : null,
     };
   });
 }

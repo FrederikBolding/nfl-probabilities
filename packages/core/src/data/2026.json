@@ -1346,20 +1346,20 @@
       {
         "teamA": "ARI",
         "teamB": "NYJ",
-        "teamAScore": 0,
-        "teamBScore": 17
+        "teamAScore": null,
+        "teamBScore": null
       },
       {
         "teamA": "LV",
         "teamB": "DEN",
-        "teamAScore": 13,
-        "teamBScore": 10
+        "teamAScore": null,
+        "teamBScore": null
       },
       {
         "teamA": "LAR",
         "teamB": "DAL",
-        "teamAScore": 7,
-        "teamBScore": 6
+        "teamAScore": null,
+        "teamBScore": null
       },
       {
         "teamA": "MIN",
