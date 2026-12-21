@@ -27,25 +27,20 @@ function permutationsExtensive(n: number) {
 function* permutationsRandomSample(
   unplayedMatchups: UndecidedMatchup[],
   samples: number,
-  teamRatings?: Record<string, TeamEloRating>
+  teamRatings?: Record<string, TeamEloRating>,
 ) {
+  const matchupProbability = unplayedMatchups.map((matchup) => {
+    if (!teamRatings) {
+      return 0.5;
+    }
+
+    const homeElo = teamRatings[matchup.teamA]!;
+    const awayElo = teamRatings[matchup.teamB]!;
+    return calculateEloProbability(homeElo.current, awayElo.current);
+  });
+
   for (let i = 0; i < samples; i++) {
-    yield unplayedMatchups.map((matchup) => {
-      const roll = Math.random();
-
-      if (teamRatings) {
-        const homeElo = teamRatings[matchup.teamA]!;
-        const awayElo = teamRatings[matchup.teamB]!;
-        const probability = calculateEloProbability(
-          homeElo.current,
-          awayElo.current
-        );
-
-        return roll < probability;
-      }
-
-      return roll < 0.5;
-    });
+    yield matchupProbability.map((probability) => Math.random() < probability);
   }
 }
 
