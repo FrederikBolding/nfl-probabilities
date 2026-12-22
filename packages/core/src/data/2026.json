@@ -1370,8 +1370,8 @@
       {
         "teamA": "KC",
         "teamB": "NE",
-        "teamAScore": null,
-        "teamBScore": null
+        "teamAScore": 20,
+        "teamBScore": 23
       }
     ],
     [
