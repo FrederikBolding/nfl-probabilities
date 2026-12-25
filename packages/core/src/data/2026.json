@@ -1378,8 +1378,8 @@
       {
         "teamA": "PHI",
         "teamB": "HOU",
-        "teamAScore": null,
-        "teamBScore": null
+        "teamAScore": 13,
+        "teamBScore": 17
       },
       {
         "teamA": "CHI",
@@ -1480,6 +1480,12 @@
         "teamBScore": null
       },
       {
+        "teamA": "JAX",
+        "teamB": "WSH",
+        "teamAScore": null,
+        "teamBScore": null
+      },
+      {
         "teamA": "ATL",
         "teamB": "NO",
         "teamAScore": null,
@@ -1534,8 +1540,8 @@
         "teamBScore": null
       },
       {
-        "teamA": "NE",
-        "teamB": "DEN",
+        "teamA": "SF",
+        "teamB": "PHI",
         "teamAScore": null,
         "teamBScore": null
       },
@@ -1552,14 +1558,8 @@
         "teamBScore": null
       },
       {
-        "teamA": "JAX",
-        "teamB": "WSH",
-        "teamAScore": null,
-        "teamBScore": null
-      },
-      {
-        "teamA": "SF",
-        "teamB": "PHI",
+        "teamA": "NE",
+        "teamB": "DEN",
         "teamAScore": null,
         "teamBScore": null
       },
