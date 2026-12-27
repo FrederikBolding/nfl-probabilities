@@ -1402,8 +1402,8 @@
       {
         "teamA": "IND",
         "teamB": "CIN",
-        "teamAScore": null,
-        "teamBScore": null
+        "teamAScore": 23,
+        "teamBScore": 41
       },
       {
         "teamA": "MIA",
@@ -1450,8 +1450,8 @@
       {
         "teamA": "MIN",
         "teamB": "WSH",
-        "teamAScore": null,
-        "teamBScore": null
+        "teamAScore": 10,
+        "teamBScore": 17
       },
       {
         "teamA": "PIT",
