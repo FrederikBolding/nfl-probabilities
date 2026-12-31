@@ -2558,11 +2558,11 @@ __metadata:
   linkType: hard
 
 "baseline-browser-mapping@npm:^2.9.0":
-  version: 2.9.10
-  resolution: "baseline-browser-mapping@npm:2.9.10"
+  version: 2.11.45
+  resolution: "baseline-browser-mapping@npm:2.11.45"
   bin:
-    baseline-browser-mapping: dist/cli.js
-  checksum: 10/e73b5b3cb9cef459f7c4d0d318f11f0f461fd0c7da390e2aa0279d497f4f7dfb8625b97d1e73a06a40e9e9070d4038b1cb77abeab9e1c3784c0f64c48c018468
+    baseline-browser-mapping: dist/cli.cjs
+  checksum: 10/6b6a62594b63bebf04c8f1a4cbef56c262b1d11eea903ea349f1d8c99d3b762c136bf13a5b6c7ee952244e6875d04e7c868af9c8da03ebb3534067d904e11f4c
   languageName: node
   linkType: hard
 
