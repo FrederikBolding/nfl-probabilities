@@ -1476,8 +1476,8 @@
       {
         "teamA": "CIN",
         "teamB": "BAL",
-        "teamAScore": null,
-        "teamBScore": null
+        "teamAScore": 37,
+        "teamBScore": 30
       },
       {
         "teamA": "JAX",
