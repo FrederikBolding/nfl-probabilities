@@ -26,23 +26,106 @@ export interface TeamRecordPoints {
   diff: number;
 }
 
-export interface TeamRecord {
-  shorthand: string;
-  division: Division;
-  record: TeamRecordData;
-  getH2H: (teams: string[]) => TeamRecordData;
-  getCommonRecord: (teams: string[]) => TeamRecordData | undefined;
-  divisionRecord: TeamRecordData;
-  conferenceRecord: TeamRecordData;
-  strengthOfVictory: TeamRecordData;
-  strengthOfSchedule: TeamRecordData;
-  points: TeamRecordPoints;
-  conferencePoints: TeamRecordPoints;
+export class TeamRecord {
+  readonly shorthand: string;
+  readonly division: Division;
+  readonly conference: Conference;
+
+  #schedule: ScheduleWithoutByes;
+  #weeks: TeamScheduleWeek[];
+
+  #h2h?: Record<string, TeamRecordData>;
+  #commonRecord?: Record<string, TeamRecordData | undefined>;
+
+  #record?: TeamRecordData;
+  #divisionRecord?: TeamRecordData;
+  #conferenceRecord?: TeamRecordData;
+  #strengthOfVictory?: TeamRecordData;
+  #strengthOfSchedule?: TeamRecordData;
+  #points?: TeamRecordPoints;
+  #conferencePoints?: TeamRecordPoints;
+
+  constructor(schedule: ScheduleWithoutByes, team: Team) {
+    this.shorthand = team.shorthand;
+    this.division = team.division;
+    this.conference = team.conference;
+    this.#schedule = schedule;
+    this.#weeks = schedule[team.shorthand]!;
+  }
+
+  get record(): TeamRecordData {
+    return (this.#record ??= getRecord(this.#weeks));
+  }
+
+  getH2H(input: string[]): TeamRecordData {
+    const h2h = (this.#h2h ??= {});
+    const cacheKey = input.join();
+    if (!(cacheKey in h2h)) {
+      h2h[cacheKey] = getRecordAgainst(this.#weeks, input);
+    }
+    return h2h[cacheKey]!;
+  }
+
+  getCommonRecord(input: string[]): TeamRecordData | undefined {
+    const commonRecord = (this.#commonRecord ??= {});
+    const cacheKey = input.join();
+    if (!(cacheKey in commonRecord)) {
+      commonRecord[cacheKey] = getCommonRecord(
+        this.#schedule,
+        this.shorthand,
+        input,
+      );
+    }
+    return commonRecord[cacheKey];
+  }
+
+  get divisionRecord(): TeamRecordData {
+    return (this.#divisionRecord ??= getDivisionRecord(
+      this.#weeks,
+      this.division,
+    ));
+  }
+
+  get conferenceRecord(): TeamRecordData {
+    return (this.#conferenceRecord ??= getConferenceRecord(
+      this.#weeks,
+      this.conference,
+    ));
+  }
+
+  get strengthOfVictory(): TeamRecordData {
+    return (this.#strengthOfVictory ??= getStrengthOfSchedule(
+      this.#schedule,
+      this.shorthand,
+      true,
+    ));
+  }
+
+  get strengthOfSchedule(): TeamRecordData {
+    return (this.#strengthOfSchedule ??= getStrengthOfSchedule(
+      this.#schedule,
+      this.shorthand,
+      false,
+    ));
+  }
+
+  get points(): TeamRecordPoints {
+    return (this.#points ??= getPoints(this.#weeks));
+  }
+
+  get conferencePoints(): TeamRecordPoints {
+    return (this.#conferencePoints ??= getPoints(
+      this.#weeks.filter((week) => {
+        const opponentConference = TEAM_MAP[week.opponent]!.conference;
+        return opponentConference === this.conference;
+      }),
+    ));
+  }
 }
 
 function getRecord(
   weeks: TeamScheduleWeek[],
-  filterFn?: (value: TeamScheduleWeek) => boolean
+  filterFn?: (value: TeamScheduleWeek) => boolean,
 ) {
   const record = weeks.reduce<{
     wins: number;
@@ -66,7 +149,7 @@ function getRecord(
       wins: 0,
       losses: 0,
       draws: 0,
-    }
+    },
   );
   return calculateWL(record);
 }
@@ -98,7 +181,7 @@ function getDivisionRecord(weeks: TeamScheduleWeek[], division: Division) {
 
 function getConferenceRecord(
   weeks: TeamScheduleWeek[],
-  conference: Conference
+  conference: Conference,
 ) {
   const conferenceTeams = conference === Conference.AFC ? AFC_TEAMS : NFC_TEAMS;
   return getRecordAgainst(weeks, conferenceTeams);
@@ -107,7 +190,7 @@ function getConferenceRecord(
 function getCommonRecord(
   schedule: ScheduleWithoutByes,
   teamShorthand: string,
-  teamShorthands: string[]
+  teamShorthands: string[],
 ) {
   const ownSchedule = schedule[teamShorthand]!;
   const opponents = [...new Set(ownSchedule.map((week) => week.opponent))];
@@ -120,7 +203,7 @@ function getCommonRecord(
         ),
       );
     },
-    opponents
+    opponents,
   );
 
   if (commonOpponents.length >= 4) {
@@ -133,7 +216,7 @@ function getCommonRecord(
 function getStrengthOfSchedule(
   schedule: ScheduleWithoutByes,
   teamShorthand: string,
-  victoryOnly: boolean
+  victoryOnly: boolean,
 ) {
   const ownSchedule = schedule[teamShorthand]!;
 
@@ -155,7 +238,7 @@ function getStrengthOfSchedule(
       wins: 0,
       losses: 0,
       draws: 0,
-    }
+    },
   );
 
   return calculateWL(totalRecord);
@@ -175,102 +258,13 @@ function getPoints(weeks: TeamScheduleWeek[]) {
 
       return accumulator;
     },
-    { for: 0, against: 0, diff: 0 }
+    { for: 0, against: 0, diff: 0 },
   );
 }
 
 export function getMultipleRecords(
   schedule: ScheduleWithoutByes,
-  teams: Team[]
+  teams: Team[],
 ): TeamRecord[] {
-  return teams.map((team) => {
-    const weeks = schedule[team.shorthand]!;
-    const h2h = {} as Record<string, TeamRecordData>;
-    const commonRecord = {} as Record<string, TeamRecordData | undefined>;
-    return {
-      shorthand: team.shorthand,
-      division: team.division,
-      // These getters below are ugly, but more performant (lazy and memoized).
-      get record(): TeamRecordData {
-        // @ts-ignore TypeScript doesn't like this with good reason.
-        delete this.record;
-        // @ts-ignore TypeScript doesn't like this with good reason.
-        this.record = getRecord(weeks);
-        return this.record;
-      },
-      getH2H(input: string[]) {
-        const cacheKey = input.join();
-        if (!(cacheKey in h2h)) {
-          h2h[cacheKey] = getRecordAgainst(weeks, input);
-        }
-        return h2h[cacheKey]!;
-      },
-      getCommonRecord(input: string[]) {
-        const cacheKey = input.join();
-        if (!(cacheKey in commonRecord)) {
-          commonRecord[cacheKey] = getCommonRecord(
-            schedule,
-            team.shorthand,
-            input
-          );
-        }
-        return commonRecord[cacheKey]!;
-      },
-      get divisionRecord(): TeamRecordData {
-        // @ts-ignore TypeScript doesn't like this with good reason.
-        delete this.divisionRecord;
-        // @ts-ignore TypeScript doesn't like this with good reason.
-        this.divisionRecord = getDivisionRecord(weeks, team.division);
-        return this.divisionRecord;
-      },
-      get conferenceRecord(): TeamRecordData {
-        // @ts-ignore TypeScript doesn't like this with good reason.
-        delete this.conferenceRecord;
-        // @ts-ignore TypeScript doesn't like this with good reason.
-        this.conferenceRecord = getConferenceRecord(weeks, team.conference);
-        return this.conferenceRecord;
-      },
-      get strengthOfVictory(): TeamRecordData {
-        // @ts-ignore TypeScript doesn't like this with good reason.
-        delete this.strengthOfVictory;
-        // @ts-ignore TypeScript doesn't like this with good reason.
-        this.strengthOfVictory = getStrengthOfSchedule(
-          schedule,
-          team.shorthand,
-          true
-        );
-        return this.strengthOfVictory;
-      },
-      get strengthOfSchedule(): TeamRecordData {
-        // @ts-ignore TypeScript doesn't like this with good reason.
-        delete this.strengthOfSchedule;
-        // @ts-ignore TypeScript doesn't like this with good reason.
-        this.strengthOfSchedule = getStrengthOfSchedule(
-          schedule,
-          team.shorthand,
-          false
-        );
-        return this.strengthOfSchedule;
-      },
-      get points(): TeamRecordPoints {
-        // @ts-ignore TypeScript doesn't like this with good reason.
-        delete this.points;
-        // @ts-ignore TypeScript doesn't like this with good reason.
-        this.points = getPoints(weeks);
-        return this.points;
-      },
-      get conferencePoints(): TeamRecordPoints {
-        // @ts-ignore TypeScript doesn't like this with good reason.
-        delete this.conferencePoints;
-        // @ts-ignore TypeScript doesn't like this with good reason.
-        this.conferencePoints = getPoints(
-          weeks.filter((week) => {
-            const opponentConference = TEAM_MAP[week.opponent]!.conference;
-            return opponentConference === team.conference;
-          })
-        );
-        return this.conferencePoints;
-      },
-    };
-  });
+  return teams.map((team) => new TeamRecord(schedule, team));
 }
